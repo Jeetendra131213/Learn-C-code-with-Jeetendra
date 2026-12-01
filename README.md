@@ -25,7 +25,7 @@ This repository contains **step-by-step C++ programs** from **Beginner to Advanc
 * Practice Programs
 * College & Interview Questions
 
-## ✨ Features
+# ✨ Features
 
 * Step-by-step learning
 * Beginner-friendly examples
